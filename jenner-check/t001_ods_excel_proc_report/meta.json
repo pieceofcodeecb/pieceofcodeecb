@@ -1,0 +1,1 @@
+{"bundle":"t001_ods_excel_proc_report","source_file":"example_ods_excel.sas","source_blob_sha":"5926936cf23aa588a62f01f6017aacf0d5282bee","source_commit":"ac101f4428a6affb99b387ac742b44567d940b32","notes":"First ODS EXCEL / PROC REPORT block of the example, unchanged; autoexec supplies lib_in, p_ech and a 3-row stand-in table_2022. The second sheet block is not included."}

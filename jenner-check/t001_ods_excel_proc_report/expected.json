@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-08T17:50:00Z",
+  "_captured_run_id": "r_9e3ad07b99cf4aabbcc1c1fc1710d390",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC REPORT data=WORK.TABLE_2022",
+    "NOTE: There were 3 observations read from the data set WORK.TABLE_2022."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
